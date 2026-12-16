@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Excellence — Plateforme Scolaire Numérique",
+  "description": "Plateforme institutionnelle complète du Groupe Scolaire Horizon Excellence : vitrine, livre d'excellence, assistant IA officiel, paiements DJOMY Africa, espace parents OTP, suivi pédagogique par émargement et tour de contrôle OHADA/SYSCOHADA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
